@@ -28,3 +28,15 @@ Final #1 (tarekujjaman, 37 stories) and dev #1 (satoshi1606, 39 stories) use the
 ## Takeaway for future News editions
 
 Dev rank is a weak predictor of final placement at the top of the board. A dev top-50 finish mostly certifies "in the large pool of near-equal entries"; the final is effectively a fresh tournament among finalists. Optimising for dev rank alone (e.g. chasing +0.01% dev rate) buys little — what matters is being in the finalist pool with an image that survives ~54 head-to-heads.
+
+## Correction / deeper finding (added 6 Dec, after checking match counts per entry)
+
+The final is NOT a full re-judging of the field. Match counts in the final phase:
+
+- **35 entries played 54 matches** — the actual final heat. Their dev ranks were scattered from #43 to #14,279 (dev win rates 96.07–98.89%); only **1 of the dev top 50** was among them. Finalist selection looks like a draw from a broad pool of decent entries, not the dev leaderboard top.
+- **21,195 entries played exactly 3 matches** (61 played 0, 3 played 2). The best final rank any 3-match entry could reach was **#36** — ranks 1–35 belong to the 54-match heat; 3-match entries are ordered below by their shrunken modeled rate.
+- 833 entries won all 3 of their final matches (3-0) yet ranked below #200, because a 3-game record is shrunk hard toward the middle by the rating model.
+
+Case study — yuko-ono: dev #20 (99.0038%, 12-0) was **not drawn into the 35**. In the final she went 3-0, but her modeled rate shrank to 69.9856% (interval 33.96–100.00) → final #270. She did not lose a single match in either phase; she simply never entered the room where the final was decided.
+
+Revised takeaway: in this format there are two lotteries — the dev board (12 games) and the finalist draw (35 of ~21k). Image quality gets an entry into the plausible pool; placement in the paid zone additionally requires being drawn into the 54-match heat (or topping the 3-match pack for ranks 36–50).
